@@ -1,0 +1,70 @@
+* {
+  margin: 0;
+}
+
+.student-list {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+  -ms-flex-pack: justify;
+  justify-content: space-between;
+  -ms-flex-wrap: wrap;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 40px;
+  width: 1440px;
+  margin: auto;
+}
+
+.student {
+  border-radius: 24px;
+  background-color: #e7e0e0;
+  border: 1px solid #000;
+  width: 100%;
+  padding: 24px;
+  position: relative;
+  width: calc(50% - 60px);
+}
+
+.student__status {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 1px solid #000;
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background-color: red;
+}
+
+.student__status--isGraduated {
+  background-color: green;
+}
+.student__hobbies,
+.student__hobbies ul  {
+  display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+      gap: 10px;
+      padding: 0;
+}
+.student__hobbies ul li {
+  list-style: none;
+}
+
+.student__hobbies ul li:last-child {
+  margin-bottom: 0;
+}
+
+.student-search {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  gap: 10px;
+  width: 1440px;
+  margin: 20px auto;
+}}
